@@ -1,0 +1,27 @@
+{
+  "round": 22,
+  "race": "Qatar",
+  "slug": "qatar",
+  "files": {
+    "F1_Season2_Cumulative_R22_Qatar_GRAPH_FIXED.csv": "765031ed9be82a9cc6e56374748f3142bcfaf97eb5b11ee7c890a422113c637b",
+    "F1_Season2_Individual_R22_Qatar.csv": "e08c16dc9f72f26eee70fa7f1fc3fb222613cf6a7cf09400db06fae247c0dbb5",
+    "QC_REPORT.md": "0a254eeee3b36055680529b2b3bf77fc8eb1608de1e6aac1c571a55a7a69caf8",
+    "README.md": "7c056180aae6c7675353725a2a04a65d34e8b5c73bb4a6211c1a477db3ec5464",
+    "SAVI_League_R22_Qatar_Top10.png": "bb9f6a7a357730cf77d7885e3e0e7a6a4f7124297d31d0519a1cf44b738ae285",
+    "Teams_Update.html": "67b09c155ec4637cad69d3675c9a5ef2550d24a90898d6b33274f296b7867ca8",
+    "Teams_Update.txt": "6d65306fe6ba08cefd014f977914c70ba94a39cc32d449c98703da12aecc3626",
+    "Voiceover_R22_Qatar.md": "e443dbd401272e7329abb863db759757e70d6920be0a33fe3a009515f091bdd4",
+    "Work_Channel_Update_R22_Qatar.md": "4e8f325f76181e764644184ee14869159690345327b6b108c9c6ec7a2facc9b7",
+    "fantasygp-captures/fantasygp-row-capture.json": "46c534128069d3dfc313ed2957a1acdeb1a5c788c9089e8e3debd897faaf751b",
+    "fantasygp-captures/overall-page-1.png": "96f959dd46026fc9f53806099c616c6c62dede4afa1507319654c1e72835442f",
+    "fantasygp-captures/overall-page-2.png": "43e28d505c7e53b99aa132006725a13a106bf72a1266f3ff610718268685e358",
+    "fantasygp-captures/race-page-1.png": "c0c4083c25d0cf7ff74bdc0793ae17c7d3fac5e32e518ff1ee18a8322ba946da",
+    "fantasygp-captures/race-page-2.png": "e92268225fc905fb5b4203e65616f09b591dd253688f138069f21ff6df242f90",
+    "fantasygp-movements.json": "e0246d229aec44a095eba0b96be7639795d98c12b2df27350cfce91017c15cbc",
+    "latest_adjustments.csv": "731a1531d21278de0f4013e57ae852349c803cd95dcbb831ded3b22e191ed21d",
+    "overall_top_10.csv": "863ecc729b554ec0ab8c50a07b1eedce28008090e9bce5d932ad16ef52f5ac85",
+    "race_data.json": "5c5ceefde139449ff421f47eb1f611f777ecc0faa6537b18c1ed9af090b61015",
+    "race_top_10.csv": "608b3d24b26d4a8cf30b7c489e7ebb8febe4492ac7a4400545aa2014533df4ed",
+    "update-summary.json": "b10cf076a3a3afc6a7b91f7df07e98986e935ff27f90893336b34d73949c777d"
+  }
+}

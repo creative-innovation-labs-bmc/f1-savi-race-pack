@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "source": "FantasyGP authenticated two-page capture",
+  "latest_completed_round": 22,
+  "latest_completed_race": "Qatar",
+  "overall_pages": 2,
+  "race_pages": 2,
+  "competitors": 46,
+  "update": {
+    "status": "updated",
+    "round": 22,
+    "race": "Qatar",
+    "competitors": 46,
+    "renamed_teams": []
+  },
+  "reconciliation": {
+    "all_rows_match_previous_total_plus_race_score": true,
+    "new_adjustments": 0
+  },
+  "biggest_rise": {
+    "manager": "CharlotteWareham",
+    "movement": 2
+  },
+  "biggest_fall": {
+    "movement": -1,
+    "count": 9
+  }
+}

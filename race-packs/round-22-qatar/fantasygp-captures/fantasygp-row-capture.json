@@ -1,0 +1,582 @@
+{
+  "source": "FantasyGP authenticated league 10527",
+  "captured_round": 22,
+  "race": "Qatar",
+  "competitor_count": 46,
+  "race_pages": [
+    {
+      "page": 1,
+      "rows": [
+        {
+          "rank": 1,
+          "manager": "fooch",
+          "team": "Box Box Box",
+          "points": 178
+        },
+        {
+          "rank": 2,
+          "manager": "lou-mih",
+          "team": "We are the competition",
+          "points": 171
+        },
+        {
+          "rank": 3,
+          "manager": "AloeVira",
+          "team": "AloeVira",
+          "points": 169
+        },
+        {
+          "rank": 4,
+          "manager": "Adrian Jenkins",
+          "team": "Team Caterham",
+          "points": 162
+        },
+        {
+          "rank": 5,
+          "manager": "Ham_27",
+          "team": "WeeWums",
+          "points": 157
+        },
+        {
+          "rank": 6,
+          "manager": "Tanuja West",
+          "team": "Need More Speed",
+          "points": 156
+        },
+        {
+          "rank": 7,
+          "manager": "pgmotts",
+          "team": "Blue Flag Racing",
+          "points": 155
+        },
+        {
+          "rank": 7,
+          "manager": "JR10044",
+          "team": "Snoopy",
+          "points": 155
+        },
+        {
+          "rank": 9,
+          "manager": "Pete M",
+          "team": "Howdy Audi",
+          "points": 154
+        },
+        {
+          "rank": 10,
+          "manager": "Simon Rogerson",
+          "team": "CrashBangWallop",
+          "points": 151
+        },
+        {
+          "rank": 10,
+          "manager": "harves",
+          "team": "HHHHHH",
+          "points": 151
+        },
+        {
+          "rank": 12,
+          "manager": "Max Cutter",
+          "team": "Maximum Points",
+          "points": 149
+        },
+        {
+          "rank": 13,
+          "manager": "Goodie",
+          "team": "Ferrari strategy department",
+          "points": 147
+        },
+        {
+          "rank": 13,
+          "manager": "PJF1",
+          "team": "Renault F1",
+          "points": 147
+        },
+        {
+          "rank": 15,
+          "manager": "Andries",
+          "team": "vansF1",
+          "points": 145
+        },
+        {
+          "rank": 16,
+          "manager": "Jon Evans",
+          "team": "The Vans",
+          "points": 143
+        },
+        {
+          "rank": 17,
+          "manager": "Adolfo Fernández Benito",
+          "team": "Bravo Fernando",
+          "points": 142
+        },
+        {
+          "rank": 18,
+          "manager": "michael_sideris",
+          "team": "No Michael no",
+          "points": 136
+        },
+        {
+          "rank": 19,
+          "manager": "sl",
+          "team": "I thought this was Mario Kart",
+          "points": 135
+        },
+        {
+          "rank": 20,
+          "manager": "RichardS",
+          "team": "Save The Engine",
+          "points": 130
+        },
+        {
+          "rank": 21,
+          "manager": "NellieWhiteside",
+          "team": "Watts Up Racing",
+          "points": 128
+        },
+        {
+          "rank": 22,
+          "manager": "garettann",
+          "team": "Doohanok",
+          "points": 126
+        },
+        {
+          "rank": 22,
+          "manager": "CharlotteWareham",
+          "team": "Just an Inchident",
+          "points": 126
+        },
+        {
+          "rank": 24,
+          "manager": "dmack",
+          "team": "Strolling to Last Place",
+          "points": 125
+        },
+        {
+          "rank": 25,
+          "manager": "Martin West",
+          "team": "Murrays Mayhem",
+          "points": 119
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        {
+          "rank": 26,
+          "manager": "Kevin de Silva",
+          "team": "No Mikey No",
+          "points": 117
+        },
+        {
+          "rank": 27,
+          "manager": "daniellecheng",
+          "team": "lance strolls brake pedal",
+          "points": 116
+        },
+        {
+          "rank": 28,
+          "manager": "Pri Kumar",
+          "team": "Ibis2026",
+          "points": 115
+        },
+        {
+          "rank": 28,
+          "manager": "Ruan01",
+          "team": "bubblegun",
+          "points": 115
+        },
+        {
+          "rank": 30,
+          "manager": "redflag",
+          "team": "QuantumSpeed",
+          "points": 114
+        },
+        {
+          "rank": 31,
+          "manager": "ariel_h",
+          "team": "Nord Racing",
+          "points": 112
+        },
+        {
+          "rank": 32,
+          "manager": "Zeke",
+          "team": "Give me the drink",
+          "points": 109
+        },
+        {
+          "rank": 33,
+          "manager": "Matt Magraith",
+          "team": "Magraith Motorsport",
+          "points": 108
+        },
+        {
+          "rank": 34,
+          "manager": "BOS",
+          "team": "Piastroying The Grid",
+          "points": 104
+        },
+        {
+          "rank": 35,
+          "manager": "joydelacruz",
+          "team": "joyride",
+          "points": 98
+        },
+        {
+          "rank": 36,
+          "manager": "Scorched Almond",
+          "team": "ALMOCO",
+          "points": 97
+        },
+        {
+          "rank": 37,
+          "manager": "Corey McDonald",
+          "team": "AureConstructors Championship",
+          "points": 95
+        },
+        {
+          "rank": 38,
+          "manager": "Chelsea Innes",
+          "team": "Piastronimical Speedy",
+          "points": 93
+        },
+        {
+          "rank": 39,
+          "manager": "Jean Alesi",
+          "team": "Machined Wheel Nut",
+          "points": 92
+        },
+        {
+          "rank": 40,
+          "manager": "Christiaan",
+          "team": "Petch Racing",
+          "points": 88
+        },
+        {
+          "rank": 40,
+          "manager": "Alan Thomas",
+          "team": "Buzzin with Eddie",
+          "points": 88
+        },
+        {
+          "rank": 42,
+          "manager": "Patrick Maraun",
+          "team": "Double Parked",
+          "points": 83
+        },
+        {
+          "rank": 42,
+          "manager": "Emily Tantau",
+          "team": "Car Go Vroom Vroom Super Fast",
+          "points": 83
+        },
+        {
+          "rank": 44,
+          "manager": "Devmal",
+          "team": "Feeling Bullish",
+          "points": 82
+        },
+        {
+          "rank": 44,
+          "manager": "deciMal_oNion",
+          "team": "Octopus Ross",
+          "points": 82
+        },
+        {
+          "rank": 46,
+          "manager": "AdrianoRS",
+          "team": "Fernando is faster than you",
+          "points": 0
+        }
+      ]
+    }
+  ],
+  "overall_pages": [
+    {
+      "page": 1,
+      "rows": [
+        {
+          "rank": 1,
+          "manager": "lou-mih",
+          "team": "We are the competition",
+          "points": 4018
+        },
+        {
+          "rank": 2,
+          "manager": "Max Cutter",
+          "team": "Maximum Points",
+          "points": 3921
+        },
+        {
+          "rank": 3,
+          "manager": "JR10044",
+          "team": "Snoopy",
+          "points": 3879
+        },
+        {
+          "rank": 4,
+          "manager": "fooch",
+          "team": "Box Box Box",
+          "points": 3734
+        },
+        {
+          "rank": 5,
+          "manager": "PJF1",
+          "team": "Renault F1",
+          "points": 3719
+        },
+        {
+          "rank": 6,
+          "manager": "AloeVira",
+          "team": "AloeVira",
+          "points": 3669
+        },
+        {
+          "rank": 7,
+          "manager": "pgmotts",
+          "team": "Blue Flag Racing",
+          "points": 3660
+        },
+        {
+          "rank": 8,
+          "manager": "Matt Magraith",
+          "team": "Magraith Motorsport",
+          "points": 3495
+        },
+        {
+          "rank": 9,
+          "manager": "harves",
+          "team": "HHHHHH",
+          "points": 3484
+        },
+        {
+          "rank": 10,
+          "manager": "Adolfo Fernández Benito",
+          "team": "Bravo Fernando",
+          "points": 3476
+        },
+        {
+          "rank": 11,
+          "manager": "Adrian Jenkins",
+          "team": "Team Caterham",
+          "points": 3457
+        },
+        {
+          "rank": 12,
+          "manager": "RichardS",
+          "team": "Save The Engine",
+          "points": 3442
+        },
+        {
+          "rank": 13,
+          "manager": "Simon Rogerson",
+          "team": "CrashBangWallop",
+          "points": 3421
+        },
+        {
+          "rank": 14,
+          "manager": "Pete M",
+          "team": "Howdy Audi",
+          "points": 3384
+        },
+        {
+          "rank": 15,
+          "manager": "michael_sideris",
+          "team": "No Michael no",
+          "points": 3379
+        },
+        {
+          "rank": 16,
+          "manager": "Tanuja West",
+          "team": "Need More Speed",
+          "points": 3363
+        },
+        {
+          "rank": 17,
+          "manager": "Jon Evans",
+          "team": "The Vans",
+          "points": 3352
+        },
+        {
+          "rank": 18,
+          "manager": "Goodie",
+          "team": "Ferrari strategy department",
+          "points": 3300
+        },
+        {
+          "rank": 19,
+          "manager": "Ham_27",
+          "team": "WeeWums",
+          "points": 3270
+        },
+        {
+          "rank": 20,
+          "manager": "Martin West",
+          "team": "Murrays Mayhem",
+          "points": 3218
+        },
+        {
+          "rank": 21,
+          "manager": "Andries",
+          "team": "vansF1",
+          "points": 3165
+        },
+        {
+          "rank": 22,
+          "manager": "daniellecheng",
+          "team": "lance strolls brake pedal",
+          "points": 3064
+        },
+        {
+          "rank": 23,
+          "manager": "dmack",
+          "team": "Strolling to Last Place",
+          "points": 3060
+        },
+        {
+          "rank": 24,
+          "manager": "Jean Alesi",
+          "team": "Machined Wheel Nut",
+          "points": 3023
+        },
+        {
+          "rank": 25,
+          "manager": "CharlotteWareham",
+          "team": "Just an Inchident",
+          "points": 2994
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        {
+          "rank": 26,
+          "manager": "Patrick Maraun",
+          "team": "Double Parked",
+          "points": 2988
+        },
+        {
+          "rank": 27,
+          "manager": "Christiaan",
+          "team": "Petch Racing",
+          "points": 2958
+        },
+        {
+          "rank": 28,
+          "manager": "joydelacruz",
+          "team": "joyride",
+          "points": 2930
+        },
+        {
+          "rank": 29,
+          "manager": "Zeke",
+          "team": "Give me the drink",
+          "points": 2927
+        },
+        {
+          "rank": 30,
+          "manager": "Pri Kumar",
+          "team": "Ibis2026",
+          "points": 2866
+        },
+        {
+          "rank": 31,
+          "manager": "Ruan01",
+          "team": "bubblegun",
+          "points": 2835
+        },
+        {
+          "rank": 32,
+          "manager": "NellieWhiteside",
+          "team": "Watts Up Racing",
+          "points": 2822
+        },
+        {
+          "rank": 33,
+          "manager": "sl",
+          "team": "I thought this was Mario Kart",
+          "points": 2818
+        },
+        {
+          "rank": 34,
+          "manager": "garettann",
+          "team": "Doohanok",
+          "points": 2742
+        },
+        {
+          "rank": 35,
+          "manager": "ariel_h",
+          "team": "Nord Racing",
+          "points": 2702
+        },
+        {
+          "rank": 36,
+          "manager": "Alan Thomas",
+          "team": "Buzzin with Eddie",
+          "points": 2672
+        },
+        {
+          "rank": 37,
+          "manager": "Kevin de Silva",
+          "team": "No Mikey No",
+          "points": 2620
+        },
+        {
+          "rank": 38,
+          "manager": "Corey McDonald",
+          "team": "AureConstructors Championship",
+          "points": 2616
+        },
+        {
+          "rank": 39,
+          "manager": "redflag",
+          "team": "QuantumSpeed",
+          "points": 2573
+        },
+        {
+          "rank": 40,
+          "manager": "Devmal",
+          "team": "Feeling Bullish",
+          "points": 2501
+        },
+        {
+          "rank": 41,
+          "manager": "BOS",
+          "team": "Piastroying The Grid",
+          "points": 2483
+        },
+        {
+          "rank": 42,
+          "manager": "Emily Tantau",
+          "team": "Car Go Vroom Vroom Super Fast",
+          "points": 2223
+        },
+        {
+          "rank": 43,
+          "manager": "deciMal_oNion",
+          "team": "Octopus Ross",
+          "points": 2213
+        },
+        {
+          "rank": 44,
+          "manager": "Scorched Almond",
+          "team": "ALMOCO",
+          "points": 2147
+        },
+        {
+          "rank": 45,
+          "manager": "Chelsea Innes",
+          "team": "Piastronimical Speedy",
+          "points": 2134
+        },
+        {
+          "rank": 46,
+          "manager": "AdrianoRS",
+          "team": "Fernando is faster than you",
+          "points": 0
+        }
+      ]
+    }
+  ]
+}
